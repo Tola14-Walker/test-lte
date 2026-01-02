@@ -1,0 +1,304 @@
+(footprint "Texas_RMG0012A_WQFN-12_1.8x1.8mm_P0.4mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Texas RMG0012A WQFN, 12 Pin (https://www.ti.com/lit/ds/symlink/tmux131.pdf#page=18), generated with kicad-footprint-generator ipc_noLead_generator.py")
+	(tags "Texas WQFN NoLead")
+	(property "Reference" "REF**"
+		(at 0 -2.23 0)
+		(layer "F.SilkS")
+		(uuid "8cd22556-075a-46fa-8e12-d04d42002c4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Texas_RMG0012A_WQFN-12_1.8x1.8mm_P0.4mm"
+		(at 0 2.23 0)
+		(layer "F.Fab")
+		(uuid "ddc79f15-7abd-4bf0-8d3a-d73b13a41802")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8547dc08-ad32-4e60-8b03-8b19a840b53d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fbb99fcd-573b-475c-9535-4f7b6d236b33")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.21 -0.56)
+		(end -1.21 -0.77)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "25160d1f-2428-4d90-8645-faba4e9a0167")
+	)
+	(fp_line
+		(start -1.01 1.01)
+		(end -1.01 0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b31e50d-3322-4023-b7c3-7ce08791e4f5")
+	)
+	(fp_line
+		(start 1.01 -1.01)
+		(end 1.01 -0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c61e7bd-d832-422b-887b-571608feb290")
+	)
+	(fp_line
+		(start 1.01 1.01)
+		(end 1.01 0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2428da4-ab41-4e74-ac07-ed350c09ffbe")
+	)
+	(fp_poly
+		(pts
+			(xy -1.21 -1.01) (xy -1.45 -1.34) (xy -0.97 -1.34) (xy -1.21 -1.01)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "4d503ffc-a7f7-45cb-9824-0e10c6a1ee73")
+	)
+	(fp_line
+		(start -1.53 -1.53)
+		(end -1.53 1.53)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "70ed332e-e9ab-4018-9828-317d8defa689")
+	)
+	(fp_line
+		(start -1.53 1.53)
+		(end 1.53 1.53)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1f7fb05c-41bb-4655-b648-b682295a24dc")
+	)
+	(fp_line
+		(start 1.53 -1.53)
+		(end -1.53 -1.53)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87ead789-00ff-4144-b691-2bc974ef06e6")
+	)
+	(fp_line
+		(start 1.53 1.53)
+		(end 1.53 -1.53)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3bea68c7-1e64-4762-af9c-77f165d9ac54")
+	)
+	(fp_line
+		(start -0.9 -0.45)
+		(end -0.45 -0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ccad06c-cbfa-47dd-80b8-5607a1168fa3")
+	)
+	(fp_line
+		(start -0.9 0.9)
+		(end -0.9 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7586f5bb-3038-4bde-8ba5-c54a2cb64b6b")
+	)
+	(fp_line
+		(start -0.45 -0.9)
+		(end 0.9 -0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bb4f0699-d64c-48e6-8af0-83925a2076b4")
+	)
+	(fp_line
+		(start 0.9 -0.9)
+		(end 0.9 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eedfee51-fb7e-47ca-ad8e-f8ad11bdeba5")
+	)
+	(fp_line
+		(start 0.9 0.9)
+		(end -0.9 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0dad2211-c2b2-4840-b67a-f1de14e09cca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8a6ddeac-217f-4390-b1a6-e77db8414ca1")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.07)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.7375 -0.2)
+		(size 1.075 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c0cb2a18-0761-4472-ab98-a9667725d0f3")
+	)
+	(pad "2" smd roundrect
+		(at -0.7375 0.2)
+		(size 1.075 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6f35b6a8-8f71-4e16-bb9a-c026d77ed7da")
+	)
+	(pad "3" smd roundrect
+		(at -0.6 0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "53cdde92-b6dc-426c-b48e-2550d4c3160a")
+	)
+	(pad "4" smd roundrect
+		(at -0.2 0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "858ec5e2-8e84-4bb0-ad28-e4db36930b85")
+	)
+	(pad "5" smd roundrect
+		(at 0.2 0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "82196b9d-ebc9-4797-8f99-bfde76794178")
+	)
+	(pad "6" smd roundrect
+		(at 0.6 0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c9a01289-8bd4-4209-a15f-d5c2cd53b0f6")
+	)
+	(pad "7" smd roundrect
+		(at 0.7375 0.2)
+		(size 1.075 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "3e6a7bd1-8741-4056-8c34-1100b7c88b74")
+	)
+	(pad "8" smd roundrect
+		(at 0.7375 -0.2)
+		(size 1.075 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6c307e97-5512-4d72-bea0-6b14198880a8")
+	)
+	(pad "9" smd roundrect
+		(at 0.6 -0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e38463f5-55ec-49e1-8a15-6fcddb17911a")
+	)
+	(pad "10" smd roundrect
+		(at 0.2 -0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ac5266c1-926b-4fce-9981-3824b6acc950")
+	)
+	(pad "11" smd roundrect
+		(at -0.2 -0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "3f7c60b1-efd8-4f39-a353-f081a6e9e563")
+	)
+	(pad "12" smd roundrect
+		(at -0.6 -0.8375)
+		(size 0.2 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "4cf8b398-4b03-403e-b5f2-d905e8fd1e35")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodel/RMG0012A.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 180)
+		)
+	)
+)

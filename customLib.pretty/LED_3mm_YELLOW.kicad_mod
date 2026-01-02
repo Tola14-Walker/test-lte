@@ -1,0 +1,233 @@
+(footprint "LED_3mm_YELLOW"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 4 -0.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "42140636-b3b5-4a30-a06d-ba2d8034b393")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "LED_3mm_YELLOW"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef1ed3e3-4990-49a3-b3d6-46ceb97a21d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ad67a07-b7fd-4a4a-9d3a-a9dd557499c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dc2b88a7-4af2-4ba9-8161-ac979e5b52eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -0.28 -1.246)
+		(end -0.28 -1.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3a5fd18-57a7-40a5-b0da-44f2bfc1a765")
+	)
+	(fp_line
+		(start -0.28 1.07)
+		(end -0.28 1.226)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ce1e76e-a760-4993-9fc2-a0104a71f465")
+	)
+	(fp_line
+		(start 3.1 -1.8)
+		(end 3.5 -1.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "99f66033-6dc2-48cd-8ae9-13da5d3b8950")
+	)
+	(fp_line
+		(start 3.3 -2)
+		(end 3.3 -1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9bc0e0de-c87d-42aa-9503-bc04908f2079")
+	)
+	(fp_arc
+		(start -0.28 -1.245516)
+		(mid 1.375624 -1.997701)
+		(end 2.951397 -1.090061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a8347bd-02e9-4018-b978-6b302e4a1c9e")
+	)
+	(fp_arc
+		(start 2.951397 1.070061)
+		(mid 1.375624 1.977701)
+		(end -0.28 1.225516)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f1b5d68-1370-497b-bb7c-0a1ba16d841e")
+	)
+	(fp_line
+		(start -1.14 -2.22)
+		(end -1.14 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "66d7f493-45b6-49ea-b4da-c1aaa5397efd")
+	)
+	(fp_line
+		(start -1.14 2.2)
+		(end 3.7 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3d545753-8f57-43e5-9c96-9803bcf25d25")
+	)
+	(fp_line
+		(start 3.7 -2.22)
+		(end -1.14 -2.22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ac76c4d-ba59-47b3-bd44-3f4d327b9e28")
+	)
+	(fp_line
+		(start 3.7 2.2)
+		(end 3.7 -2.22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93860c1f-9cb8-4f38-a24d-58811e74fcd4")
+	)
+	(fp_line
+		(start -0.22 -1.17619)
+		(end -0.22 1.15619)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ab864f00-07e4-46bf-81c8-e2261e565aeb")
+	)
+	(fp_arc
+		(start -0.22 -1.17619)
+		(mid 3.18 -0.010037)
+		(end -0.219955 1.156249)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f6e8f735-1450-4e89-84a0-d37e7f2aec7e")
+	)
+	(fp_circle
+		(center 1.28 -0.01)
+		(end 2.78 -0.01)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f8df188d-6fe2-4fd1-a2d9-d65cc3b43c68")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.28 -0.01 0)
+		(layer "F.Fab")
+		(uuid "01cde4c1-8c79-4c95-87ef-5ae007bd9375")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.01 -0.01)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1388888889)
+		(uuid "ea0eb0a6-f48e-4584-a73c-a6f23c3dd799")
+	)
+	(pad "2" thru_hole circle
+		(at 2.55 -0.01)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "28a14ca4-0ccf-4ee2-811d-115b0a0cf2e2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodel/LED D3 - Yellow-Clear_cutted.step"
+		(offset
+			(xyz 1.3 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

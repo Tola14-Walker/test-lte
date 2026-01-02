@@ -1,0 +1,170 @@
+(footprint "LED_SPACER"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.1 4.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "23602d86-36d6-447c-9687-f4ea613dcbd4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LED_SPACER"
+		(at 0.45 3.71 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8f7f57fb-0657-4d69-86e0-2afa98466742")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.02 0.11 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af0dbd52-b98b-400a-afa2-0187f86cbd04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.02 0.11 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a65ed92c-7a30-434a-8f3a-f30ead91c26b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center -2.7 0)
+		(end -2.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "315ee1aa-9f1c-4776-b515-21be89026908")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.7 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "98b2025f-763b-4ada-b204-7437c3595f30")
+	)
+	(fp_line
+		(start -3.21 -3.21)
+		(end -3.21 3.21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c57fe4b5-6d33-493d-be89-75d54a4d4fda")
+	)
+	(fp_line
+		(start -3.21 3.21)
+		(end 3.22 3.21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e6fe6321-adcb-4d84-8b97-558c167e6118")
+	)
+	(fp_line
+		(start 3.22 -3.21)
+		(end -3.21 -3.21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db57f60c-310a-4120-ac89-455c8e0454bd")
+	)
+	(fp_line
+		(start 3.22 3.21)
+		(end 3.22 -3.21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f45f5b78-58e5-45e2-93de-2e05a6be3baf")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0eb03ad8-3593-41ed-bf33-479a46356a50")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.3 5.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "50dc9872-cd25-459b-b3c8-5d19239a48c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -1.27 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f62aecf2-da14-41bb-a8c8-08f7e10ee9cf")
+	)
+	(pad "2" thru_hole circle
+		(at 1.27 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8013c233-260e-4791-8d43-adb110beb6f7")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodel/LED_SPACER.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

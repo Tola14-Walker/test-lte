@@ -1,0 +1,123 @@
+(footprint "Fuse_Littlefuse_series_392"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "44af01be-ca93-402c-b590-6b6ecc2cc7df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Fuse_Littlefuse_series_392"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1f55c608-052c-4b9b-8bf9-1221d60266a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "856e6fbb-a690-428d-bbb6-17aa2b557311")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4f3933c-ad99-4dc2-bc3c-34f2f69efcf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -4.5 -2.2)
+		(end 4.5 2.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a2a8ab46-3f2b-4802-9e45-fe6da5ade955")
+	)
+	(fp_rect
+		(start -4.3 -2.05)
+		(end 4.3 2.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "04ba5ac0-5495-42cc-bbf7-f92184c2edd2")
+	)
+	(fp_rect
+		(start -4.25 -2)
+		(end 4.25 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9a7f93bd-7c28-422a-87e4-d753ffeb8ebd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "715b0c0b-6475-494c-8915-9a0475065947")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.545 0)
+		(size 2 2)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ef9cffc7-c486-4a6b-98d3-143219641612")
+	)
+	(pad "2" thru_hole circle
+		(at 2.545 0)
+		(size 2 2)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "72e792c0-d752-46d6-93f0-c1625ee883c2")
+	)
+	(group ""
+		(uuid "46b27741-a225-47c6-8cc2-0ecb41243d21")
+		(members "72e792c0-d752-46d6-93f0-c1625ee883c2" "ef9cffc7-c486-4a6b-98d3-143219641612")
+	)
+	(embedded_fonts no)
+)
